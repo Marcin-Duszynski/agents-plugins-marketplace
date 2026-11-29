@@ -1,0 +1,27 @@
+{
+  "name": "agents-plugins-marketplace",
+  "owner": {
+    "name": "Marcin-Duszynski",
+    "url": "https://github.com/Marcin-Duszynski"
+  },
+  "metadata": {
+    "description": "Portable Agent Plugins 1.0 skills for GitHub Copilot and VS Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "digital-brain",
+      "description": "A portable 5-folder Digital Brain with guided onboarding, inbox ingestion, cited queries, lightweight project tracking, health checks, and plain-writing skills.",
+      "version": "1.0.0",
+      "source": "./plugins/digital-brain",
+      "category": "productivity",
+      "tags": [
+        "knowledge-base",
+        "digital-brain",
+        "notes",
+        "projects",
+        "writing"
+      ]
+    }
+  ]
+}
