@@ -52,6 +52,10 @@ Run brain-onboard to set up my Digital Brain.
 
 `brain-onboard` creates the 5-folder layout, configures nested `AGENTS.md` support in `.vscode/settings.json`, walks you through a short profile setup, and offers an optional 2-minute first win with two sample notes.
 
+## Hands-on walkthrough
+
+Follow the [Step-by-Step Lab](docs/step-by-step-lab.md) (~25 minutes, no terminal needed) to practice all six skills end to end using the bundled sample notes.
+
 ## Alternative: Configure via `settings.json`
 
 If you prefer editing VS Code User Settings directly, open **Preferences: Open User Settings (JSON)** and add:
