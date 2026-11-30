@@ -70,6 +70,6 @@ Move the processed file from `inbox/` to `system/raw/` without modifying its con
 ## Hard constraints
 
 - Never edit or delete files in `system/raw/`. They are archived source records.
-- Never write `status: reviewed` — only the user sets that after reading a page.
+- Follow the root `AGENTS.md` review rules when the user approves pages; record `reviewed` only after explicit status confirmation.
 - Never silently overwrite a conflicting claim. Always use `> CONTRADICTION:` and cite both sources.
 - Always pause before writing in single-source mode, and always pause on contradictions even in batch mode.

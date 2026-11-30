@@ -59,8 +59,8 @@ Run brain-ingest on the sample notes in inbox/.
 ```
 
 2. **Pause and read the plan.** Copilot will list which pages it wants to create or update in `knowledge/` and highlight the date conflict between the two notes:
-   - Kickoff notes: **14 October 2026** (budget $4,500)
-   - Venue email update: **21 October 2026** (quote $4,200)
+   - Kickoff notes: **Tuesday of next calendar week** (budget $4,500)
+   - Venue email update: **Thursday of the same week**, proposed instead of Tuesday (quote $4,200). `brain-onboard` calculates the full dates on the day you run the exercise.
 3. Reply `yes` to approve the plan.
 
 ### What to check after ingest
@@ -116,12 +116,16 @@ Run brain-project to start a new project called Quarterly Offsite.
 1. Paste:
 
 ```text
-Run brain-project to update Quarterly Offsite: Operations confirmed 21 October is final and vegetarian catering is booked. We still need to decide on hybrid streaming by Friday.
+Run brain-project to update Quarterly Offsite: Operations confirmed the proposed Thursday date in the sample venue email is final and vegetarian catering is booked. We still need to decide on hybrid streaming by Friday.
 ```
+
+### Confirm document review
+
+After reading the brief or dated update, say "The documents look correct." Copilot should list the document paths and ask whether to mark them as `reviewed`. Confirm to let Copilot change the status. It should leave raw notes and past log entries unchanged. You do not need to edit YAML by hand.
 
 ### What to check after project update
 
-- `projects/quarterly-offsite/` contains `brief.md`, `log.md`, and a dated note `YYYY-MM-DD-....md` with `status: for_review`.
+- `projects/quarterly-offsite/` contains `brief.md`, `log.md`, and a dated note `YYYY-MM-DD-....md` with `status: for_review`, or `status: reviewed` after you explicitly confirm the review-status change.
 - `projects/quarterly-offsite/log.md` has the newest entry at the **top**, recording both **What changed** and **Why** (without editing the earlier entry).
 - `projects/index.md` shows the updated date and headline.
 

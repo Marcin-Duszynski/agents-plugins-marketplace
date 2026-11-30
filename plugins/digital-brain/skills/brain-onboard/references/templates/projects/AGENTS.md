@@ -21,7 +21,7 @@ project: <slug>
 ---
 ```
 
-- Always start agent-drafted files with `status: for_review`. Never write `status: reviewed` — only the user sets that.
+- Start new agent-drafted documents with `status: for_review`. For review confirmation and status changes, follow the root `AGENTS.md` review rules.
 - Never edit or delete old entries in `log.md`. Add a new entry at the top instead.
 - Refresh the project's row in `projects/index.md` after every update.
 - Keep project outputs inside `projects/<slug>/`, not in `outputs/`.

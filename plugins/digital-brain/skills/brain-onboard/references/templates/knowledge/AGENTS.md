@@ -30,7 +30,7 @@ sources:
 ```
 
 - `type` is `concept` or `entity`. Keep reasoning on concept pages; keep entity pages short hubs.
-- `status` is `draft`, `reviewed`, or `needs_update`. Only the user marks a page `reviewed`.
+- `status` is `draft`, `reviewed`, or `needs_update`. Follow the root `AGENTS.md` review rules. Use `draft` after ordinary edits to reviewed pages and `needs_update` when conflicts remain.
 
 ## Citations and contradictions
 

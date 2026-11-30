@@ -87,5 +87,5 @@ Apply the `unslop` skill so the prose is plain and direct. Keep all project file
 
 - Never save or change `brief.md` without showing the draft and getting user confirmation.
 - Never edit or delete past entries in `log.md`.
-- Never write `status: reviewed` — only the user sets that.
+- Follow the root `AGENTS.md` review rules when the user approves documents. After explicit status confirmation, the agent may update `brief.md` review metadata without another content-draft approval.
 - Keep project work inside `projects/<slug>/`.

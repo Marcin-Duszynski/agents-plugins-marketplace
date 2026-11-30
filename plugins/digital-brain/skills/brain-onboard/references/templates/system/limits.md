@@ -12,7 +12,7 @@ Read this before trusting the brain on an important decision. A tidy set of note
 
 ### 1. Error compounding
 If the AI writes a subtle mistake into one page, later queries repeat it. If that answer is filed back, two pages now agree on the wrong claim.
-- **Mitigation:** Run `brain-check` regularly. Only set `status: reviewed` after *you* verify a page. Before costly decisions, check the original file in `system/raw/`.
+- **Mitigation:** Run `brain-check` regularly. Only mark a page `reviewed` after you verify it. The agent may record this status with your explicit confirmation under the root `AGENTS.md` review rules. Before costly decisions, check the original file in `system/raw/`.
 
 ### 2. Hallucination does not disappear
 Citations look authoritative, but a `[source: file.md]` tag only proves the AI wrote a filename next to a sentence. It can still invent a connection that neither source makes.

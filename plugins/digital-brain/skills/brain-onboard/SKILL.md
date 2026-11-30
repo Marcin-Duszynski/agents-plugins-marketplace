@@ -93,13 +93,27 @@ After saving `system/about.md`, offer:
 > Your Digital Brain is ready. Want a 2-minute guided first win? I can drop two short sample notes into `inbox/` so you can try `brain-ingest` (including contradiction detection) and `brain-query` right away.
 
 If the user says yes:
-1. Copy `references/samples/sample-meeting-notes-kickoff.md` and `references/samples/sample-email-venue-update.md` into `inbox/`.
-2. Guide the user to run `brain-ingest` on the two notes so they see the pre-write plan, citations, relative Markdown links, and the date contradiction (14 October vs. 21 October).
+1. Render the two templates in `references/samples/` into new files in `inbox/`, using the date rules below. Keep the sample filenames. If either target exists, ask before generating another pair. Never overwrite or re-date existing notes or archived sources.
+2. Guide the user to run `brain-ingest` on the two notes so they see the pre-write plan, citations, relative Markdown links, and the date contradiction, Tuesday versus Thursday of next week.
 3. Guide the user to run one cross-note `brain-query` (for example: *"What is the current plan and what is still unresolved for the quarterly offsite?"*) so they see cited answers and `## Gaps`.
+
+### Sample date rules
+
+Apply these rules only when the user accepts the guided first win.
+
+- Read the user's current local date from the available environment. If the date or local time zone is unavailable or unclear, ask the user. Do not infer it from sample files, repository history, or model knowledge.
+- Calculate all dates once for the pair. Next week is the next Monday-to-Sunday calendar week. If today is Monday, next Monday is seven days later.
+- Find next Monday by adding `7 - weekday` days to today, where Monday is 0 and Sunday is 6. Use calendar-date arithmetic, not fixed 24-hour durations.
+- Replace `{{GENERATED_DATE}}` with today in ISO `YYYY-MM-DD` format in both notes.
+- Replace `{{VENUE_OPTIONS_DATE}}` with next Monday, `{{ORIGINAL_EVENT_DATE}}` with next Tuesday, and `{{UPDATED_EVENT_DATE}}` with next Thursday. Write these event and action dates as `D Month YYYY`, including the year in every occurrence.
+- Use the same original date in both notes. Keep the same event, location, budget, and unresolved questions. The second note proposes the new date; it does not confirm a final decision.
+- Before saving, check that all dates are valid, the event dates differ, and both event dates fall in next week. Check that the action deadline is before both event dates and after today. Verify that no template markers remain.
+- Show the generated original and proposed dates to the user. Generate files only; do not modify the bundled templates.
 
 ## Hard constraints
 
 - Never overwrite existing user notes or unrelated keys in `.vscode/settings.json`.
+- When an existing brain has older review rules that require manual status edits, offer a targeted instruction update. Show the proposed changes and wait for approval before applying them. Do not silently overwrite existing instruction files.
 - Never write `system/about.md` without showing the full proposal and getting explicit confirmation.
 - Never copy an entire personality assessment into `system/about.md` — extract operational bullets only.
 - Always display the data-safety notice before collecting profile information.
