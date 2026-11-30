@@ -21,7 +21,7 @@ Write knowledge pages in the language of the source or the user's brain. Keep YA
 1. Read `knowledge/index.md`, `knowledge/AGENTS.md`, and relevant area indexes. Follow the area structure rules in `knowledge/AGENTS.md`.
 2. Read the target file(s) in `inbox/`.
 3. Identify every concept or entity the source touches, which existing pages in `knowledge/` should be updated, which new pages should be created, and whether any claim contradicts an existing page.
-4. If the source looks like project-specific progress rather than reusable knowledge, stop and ask whether it belongs in `projects/` via `brain-project` instead.
+4. If the source looks like project-specific progress rather than reusable knowledge, stop and ask whether it belongs in `projects/`. If the user confirms it belongs to a project, pass the exact `inbox/<file>` path to `brain-project` and do not create a knowledge page for it.
 
 ### 2. Present the plan and pause for confirmation
 
@@ -65,7 +65,7 @@ sources:
 
 ### 5. Archive the original source
 
-Move the processed file from `inbox/` to `system/raw/` without modifying its contents.
+Move the processed file from `inbox/` to `system/raw/` without modifying its contents. Never overwrite an existing file in `system/raw/`. If a file with the same name already exists there, stop, leave the source in `inbox/`, and ask the user how to resolve the collision.
 
 ## Hard constraints
 

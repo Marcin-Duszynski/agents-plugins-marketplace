@@ -1,6 +1,6 @@
 ---
 name: brain-onboard
-description: Set up a new 5-folder Digital Brain workspace, configure AGENTS.md and VS Code nested instructions, create or update system/about.md, and optionally run a 2-minute guided first win.
+description: Set up a new 5-folder Digital Brain workspace, configure AGENTS.md and VS Code nested instructions, create or update system/about.md, check existing workspaces for outdated template rules, and optionally run a 2-minute guided first win.
 ---
 
 # Brain Onboard
@@ -14,6 +14,7 @@ Run the conversation in the language the user writes in. Keep folder names and s
 - Setting up a new Digital Brain in an empty folder
 - Adding Digital Brain scaffolding to an existing folder
 - Updating `system/about.md` when the user's role, preferences, or goals change
+- Updating an existing Digital Brain's instruction or system files after a plugin update
 
 ## Workflow
 
@@ -81,9 +82,12 @@ Ask: *"Does this look right? Say 'save' or tell me what to adjust."* Write `syst
 
 #### Re-run mode (when `system/about.md` already exists)
 
-1. Read `system/about.md` and summarize it in 3–4 lines.
-2. Ask: *"What changed?"*
-3. Draft only the requested delta and show the updated section for confirmation.
+1. **Check workspace rules against current templates:** Read existing `AGENTS.md`, `projects/AGENTS.md`, `knowledge/AGENTS.md`, `system/brain.md`, `system/limits.md`, and the top description line of `knowledge/log.md`. Compare them with `references/templates/` for outdated plugin rules, such as manual-only review status edits, missing area-index rules, read-only query logging, or inbox archiving for projects.
+   - If any files have outdated rules, show the exact proposed changes file by file and wait for explicit approval before editing.
+   - Preserve user customizations and never edit or delete past entries in `knowledge/log.md` (update only its top description line if outdated).
+   - If existing files already match current rules, say so briefly.
+2. **Update `system/about.md` (if needed):** Read `system/about.md`, summarize it in 3–4 lines, and ask: *"Anything in your profile you want to update?"*
+3. If the user asks for profile changes, draft only the requested delta and show the updated section for confirmation.
 4. After confirmation, save the change and append a dated bullet to the `## History` section of `system/about.md`.
 
 ### Step 6: Optional 2-minute guided first win
@@ -113,7 +117,7 @@ Apply these rules only when the user accepts the guided first win.
 ## Hard constraints
 
 - Never overwrite existing user notes or unrelated keys in `.vscode/settings.json`.
-- When an existing brain has older rules (such as manual-only review status edits or read-only query logging in `system/brain.md`, `knowledge/AGENTS.md`, or `knowledge/log.md`), offer a targeted update. Show the proposed changes and wait for approval before applying them. Do not silently overwrite existing files.
+- Never silently overwrite existing instruction or system files. Show proposed template-rule updates and wait for explicit approval, and never edit or delete past entries in `knowledge/log.md`.
 - Never write `system/about.md` without showing the full proposal and getting explicit confirmation.
 - Never copy an entire personality assessment into `system/about.md` — extract operational bullets only.
 - Always display the data-safety notice before collecting profile information.

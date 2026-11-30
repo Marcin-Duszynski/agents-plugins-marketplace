@@ -25,3 +25,12 @@ project: <slug>
 - Never edit or delete old entries in `log.md`. Add a new entry at the top instead.
 - Refresh the project's row in `projects/index.md` after every update.
 - Keep project outputs inside `projects/<slug>/`, not in `outputs/`.
+
+## Sources from `inbox/`
+
+- Before writing a project record from an `inbox/` file, check whether `system/raw/` already contains a file with the same name. Never overwrite an existing archive file.
+- Cite the source file with `[source: file-name.md]` in `brief.md` or the dated artefact.
+- Move the original file unchanged from `inbox/` to `system/raw/` only after `brief.md` or the dated artefact, `log.md`, and `projects/index.md` all succeed.
+- Apply archiving only to files processed from `inbox/`, not to updates supplied in chat.
+- If any project write or the archive move fails, leave the source in `inbox/` and report which step failed.
+- After archiving, verify that the source appears unchanged in `system/raw/`, no longer appears in `inbox/`, and is cited in the project record.

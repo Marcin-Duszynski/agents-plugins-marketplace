@@ -16,14 +16,15 @@ Read `system/about.md` before answering so you match the user's context and comm
 
 - **General knowledge** (a concept, method, article, reusable insight) -> `brain-ingest` -> `knowledge/`
 - **Project work** (a decision, progress update, meeting outcome for a specific deliverable) -> `brain-project` -> `projects/`
+- **Archiving:** Both inbox workflows move processed originals unchanged from `inbox/` to `system/raw/` as the final step after all writes succeed.
 - **Unsure?** Ask the user before writing.
 
 ## Workflows
 
 1. **Onboard (`brain-onboard`):** Scaffold the workspace, configure `.vscode/settings.json`, and create or update `system/about.md`.
-2. **Ingest (`brain-ingest`):** Compile sources from `inbox/` into `knowledge/`, check the plan with the user before writing, keep citations and relative Markdown links, flag contradictions, update `knowledge/index.md` and `knowledge/log.md`, and move the original file to `system/raw/`.
+2. **Ingest (`brain-ingest`):** Compile sources from `inbox/` into `knowledge/`, check the plan with the user before writing, keep citations and relative Markdown links, flag contradictions, update `knowledge/index.md` and `knowledge/log.md`, and move the original file unchanged to `system/raw/`. If the user confirms a source belongs to a project, pass the exact `inbox/` path to `brain-project` without creating a knowledge page.
 3. **Query (`brain-query`):** Read `knowledge/index.md`, answer from `knowledge/` with `[source: ...]` citations, mark any outside knowledge explicitly, and save substantial answers to `outputs/YYYY-MM-DD-<slug>.md` with `## What this is built on` and `## Gaps`. Leave `knowledge/log.md` unchanged for read-only queries; log an `update` only if the user approves filing synthesis back into `knowledge/`.
-4. **Project (`brain-project`):** Start a new project (`brief.md`, `log.md`, `projects/index.md`) or record an update (dated file, append-only `log.md`, refreshed `projects/index.md`).
+4. **Project (`brain-project`):** Start a new project (`brief.md`, `log.md`, `projects/index.md`) or record an update (dated file, append-only `log.md`, refreshed `projects/index.md`). When processing a file from `inbox/`, check for an existing archive file first, cite the source, and move the original unchanged to `system/raw/` only after all project writes succeed (never overwrite files in `system/raw/`, and do not archive chat-only updates).
 5. **Check (`brain-check`):** Run a non-mutating 5-point health check across `knowledge/` and `projects/` and rank issues by severity.
 
 ## Writing and linking rules

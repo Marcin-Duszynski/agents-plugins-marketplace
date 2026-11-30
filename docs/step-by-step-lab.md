@@ -168,4 +168,5 @@ Use unslop to rewrite this stakeholder update in plain English:
 
 - **Copilot does not recognize `brain-onboard`:** Open **Agent Customizations -> Installed** in VS Code and confirm `digital-brain` is installed and enabled. Restart the Chat session if you just installed it.
 - **Nested `AGENTS.md` rules are ignored:** Check `.vscode/settings.json` and confirm `"chat.useNestedAgentsMdFiles": true` is present.
-- **Want to refresh your profile later?** Run `brain-onboard` again in the same folder — it summarizes `system/about.md` and updates only what changed.
+- **Want to refresh your profile later?** Run `brain-onboard` again in the same folder. It checks for outdated template rules, summarizes `system/about.md`, and updates only what you approve.
+- **Updated the plugin in an existing Digital Brain?** Run `brain-onboard` again in that folder. It compares your instruction and system files against the latest templates and asks for approval before applying targeted updates.
