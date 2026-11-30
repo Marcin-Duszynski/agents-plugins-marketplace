@@ -1,6 +1,6 @@
 ---
 name: brain-query
-description: Answer questions from knowledge/ with source citations, mark outside knowledge explicitly, save substantial answers to outputs/ with What this is built on and Gaps sections, and log the query.
+description: Answer questions from knowledge/ with source citations, mark outside knowledge explicitly, and save substantial answers to outputs/ with What this is built on and Gaps sections.
 ---
 
 # Brain Query
@@ -47,11 +47,7 @@ For any non-trivial answer (briefing, comparison, cross-note synthesis, or decis
 
 Never leave `## Gaps` blank; if there are no obvious gaps, state what assumptions remain unverified or only backed by a single source.
 
-### 4. Log the query
-
-Append a `query` entry to `knowledge/log.md` naming the question, the output file (if saved), and the pages consulted.
-
-### 5. Offer opt-in file-back
+### 4. Offer opt-in file-back
 
 If the query produced a useful new synthesis or comparison across multiple pages, ask:
 
@@ -63,4 +59,5 @@ Follow the area structure rules in `knowledge/AGENTS.md` and update affected ind
 
 - Never invent a `[source: ...]` citation. Every citation must match a real source recorded in `knowledge/`.
 - Never edit files in `system/raw/`.
+- Leave `knowledge/log.md` unchanged for read-only queries. Append an `update` entry to `knowledge/log.md` only when the user approves writing synthesis back into `knowledge/`.
 - Never file a query answer back into `knowledge/` without user approval.

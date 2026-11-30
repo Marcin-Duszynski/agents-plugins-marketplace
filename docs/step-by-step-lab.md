@@ -91,7 +91,7 @@ Run brain-query: What is the current plan and budget for the quarterly offsite, 
 - The file ends with two required sections:
   - `## What this is built on` — links back to the `knowledge/` pages and raw sources.
   - `## Gaps` — explicitly lists open questions (for example, dietary requirements and whether remote attendees join afternoon workshops) instead of guessing.
-- `knowledge/log.md` has a new `query` entry.
+- `knowledge/log.md` stays unchanged for a read-only query. An `update` entry is added only if you approve filing synthesis back into `knowledge/`.
 - Copilot asks before filing any new synthesis back into `knowledge/` — you decide yes or no.
 
 ---

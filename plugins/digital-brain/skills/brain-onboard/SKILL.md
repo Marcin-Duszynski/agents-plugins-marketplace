@@ -113,7 +113,7 @@ Apply these rules only when the user accepts the guided first win.
 ## Hard constraints
 
 - Never overwrite existing user notes or unrelated keys in `.vscode/settings.json`.
-- When an existing brain has older review rules that require manual status edits, offer a targeted instruction update. Show the proposed changes and wait for approval before applying them. Do not silently overwrite existing instruction files.
+- When an existing brain has older rules (such as manual-only review status edits or read-only query logging in `system/brain.md`, `knowledge/AGENTS.md`, or `knowledge/log.md`), offer a targeted update. Show the proposed changes and wait for approval before applying them. Do not silently overwrite existing files.
 - Never write `system/about.md` without showing the full proposal and getting explicit confirmation.
 - Never copy an entire personality assessment into `system/about.md` — extract operational bullets only.
 - Always display the data-safety notice before collecting profile information.

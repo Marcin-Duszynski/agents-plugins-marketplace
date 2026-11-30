@@ -36,4 +36,4 @@ sources:
 
 - Attach `[source: file-name.md]` to every claim.
 - Never overwrite a conflicting claim silently. Keep both positions under a `> CONTRADICTION:` block with both source citations and set `status: needs_update`.
-- Update affected area indexes and the main area index when their entries change. Append to `knowledge/log.md` after every ingest, query, or update.
+- Update affected area indexes and the main area index when their entries change. Append to `knowledge/log.md` after every ingest, update, or saved check. Leave `knowledge/log.md` unchanged for read-only queries.

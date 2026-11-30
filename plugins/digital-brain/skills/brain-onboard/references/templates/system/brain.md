@@ -22,7 +22,7 @@ Read `system/about.md` before answering so you match the user's context and comm
 
 1. **Onboard (`brain-onboard`):** Scaffold the workspace, configure `.vscode/settings.json`, and create or update `system/about.md`.
 2. **Ingest (`brain-ingest`):** Compile sources from `inbox/` into `knowledge/`, check the plan with the user before writing, keep citations and relative Markdown links, flag contradictions, update `knowledge/index.md` and `knowledge/log.md`, and move the original file to `system/raw/`.
-3. **Query (`brain-query`):** Read `knowledge/index.md`, answer from `knowledge/` with `[source: ...]` citations, mark any outside knowledge explicitly, save substantial answers to `outputs/YYYY-MM-DD-<slug>.md` with `## What this is built on` and `## Gaps`, and append to `knowledge/log.md`.
+3. **Query (`brain-query`):** Read `knowledge/index.md`, answer from `knowledge/` with `[source: ...]` citations, mark any outside knowledge explicitly, and save substantial answers to `outputs/YYYY-MM-DD-<slug>.md` with `## What this is built on` and `## Gaps`. Leave `knowledge/log.md` unchanged for read-only queries; log an `update` only if the user approves filing synthesis back into `knowledge/`.
 4. **Project (`brain-project`):** Start a new project (`brief.md`, `log.md`, `projects/index.md`) or record an update (dated file, append-only `log.md`, refreshed `projects/index.md`).
 5. **Check (`brain-check`):** Run a non-mutating 5-point health check across `knowledge/` and `projects/` and rank issues by severity.
 
