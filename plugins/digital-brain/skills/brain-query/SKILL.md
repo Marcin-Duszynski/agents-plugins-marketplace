@@ -19,7 +19,7 @@ Answer in the language the user asks in.
 
 ### 1. Read the map first
 
-Read `knowledge/index.md` to locate relevant pages in `knowledge/`. Read only the pages that bear on the question (plus any linked pages needed to check contradictions).
+Read `knowledge/AGENTS.md`, then `knowledge/index.md` and relevant `knowledge/<area>/index.md` files to locate topic pages. Include any indexed legacy root-level pages. Read only the pages that bear on the question (plus any linked pages needed to check contradictions).
 
 ### 2. Draft a cited answer
 
@@ -39,7 +39,7 @@ For any non-trivial answer (briefing, comparison, cross-note synthesis, or decis
 [Cited answer]
 
 ## What this is built on
-- [Page Name](../knowledge/page-name.md) (`source-file.md`)
+- [Page Name](../knowledge/<area>/page-name.md) (`source-file.md`)
 
 ## Gaps
 - [Specific questions, missing evidence, or unresolved contradictions the brain could not answer]
@@ -57,7 +57,7 @@ If the query produced a useful new synthesis or comparison across multiple pages
 
 > Want me to file this synthesis back into `knowledge/` as a new page or update an existing page?
 
-Write back to `knowledge/` **only after the user explicitly agrees**, and log that write as an `update` in `knowledge/log.md`.
+Follow the area structure rules in `knowledge/AGENTS.md` and update affected indexes. Write back to `knowledge/` **only after the user explicitly agrees**, and log that write as an `update` in `knowledge/log.md`.
 
 ## Hard constraints
 

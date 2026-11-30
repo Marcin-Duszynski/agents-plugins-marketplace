@@ -52,6 +52,10 @@ Run brain-onboard to set up my Digital Brain.
 
 `brain-onboard` creates the 5-folder layout, configures nested `AGENTS.md` support in `.vscode/settings.json`, walks you through a short profile setup, and offers an optional 2-minute first win with two sample notes.
 
+## Knowledge areas
+
+Store topics in `knowledge/<area>/<topic>.md`, for example `knowledge/delivery/uat-planning.md`. The main `knowledge/index.md` lists areas. Each area has its own `index.md` with topic links. Area folder names are in English. Areas are created when needed, not during setup. Existing root-level pages stay in place until you approve a move.
+
 ## Hands-on walkthrough
 
 Follow the [Step-by-Step Lab](docs/step-by-step-lab.md) (~25 minutes, no terminal needed) to practice all six skills end to end using the bundled sample notes.

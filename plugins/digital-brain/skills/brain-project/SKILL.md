@@ -22,7 +22,7 @@ Read `projects/index.md` and `projects/AGENTS.md`. Derive a lowercase kebab-case
 
 ### 2. Check existing knowledge
 
-Check `knowledge/index.md`. If relevant pages already exist, mention them and offer to link them from the brief. Skip quietly if `knowledge/` is empty.
+Check `knowledge/index.md` and relevant area indexes. If relevant pages already exist, mention them and offer to link them from the brief. Skip quietly if `knowledge/` is empty.
 
 ### 3. Run a focused brief interview
 

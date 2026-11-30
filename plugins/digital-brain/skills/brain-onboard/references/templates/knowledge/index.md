@@ -1,6 +1,6 @@
 # Knowledge Index
 
-Table of contents for `knowledge/`. Read this file first on every ingest and query. Keep each description to one line.
+Table of contents for knowledge areas. Read this file first on every ingest and query, then read the relevant area indexes. Add an area when its first topic is created.
 
-| Page | Type | Status | Sources | Summary |
-|---|---|---|---|---|
+| Area | Summary |
+|---|---|

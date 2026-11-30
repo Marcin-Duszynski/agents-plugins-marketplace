@@ -18,7 +18,7 @@ Write knowledge pages in the language of the source or the user's brain. Keep YA
 
 ### 1. Read the source and map against the index
 
-1. Read `knowledge/index.md` and `knowledge/AGENTS.md`.
+1. Read `knowledge/index.md`, `knowledge/AGENTS.md`, and relevant area indexes. Follow the area structure rules in `knowledge/AGENTS.md`.
 2. Read the target file(s) in `inbox/`.
 3. Identify every concept or entity the source touches, which existing pages in `knowledge/` should be updated, which new pages should be created, and whether any claim contradicts an existing page.
 4. If the source looks like project-specific progress rather than reusable knowledge, stop and ask whether it belongs in `projects/` via `brain-project` instead.
@@ -27,7 +27,7 @@ Write knowledge pages in the language of the source or the user's brain. Keep YA
 
 Show a short plan before writing:
 - **Source:** `inbox/<file>`
-- **Pages to create:** list with one-line purpose
+- **Areas and pages to create:** list full paths with one-line purpose, including any new area index
 - **Pages to update:** list with what changes
 - **Contradictions detected:** highlight any conflict with an existing claim (quote both sources)
 
@@ -37,7 +37,7 @@ Ask: *"Shall I go ahead with this plan?"* Wait for explicit approval before edit
 
 ### 3. Write and cross-link pages in `knowledge/`
 
-- Use lowercase kebab-case filenames (for example, `quarterly-offsite.md`).
+- Store topic pages at `knowledge/<area>/<topic>.md` under the area structure rules. For example, `knowledge/event-planning/quarterly-offsite.md`.
 - Start every page with YAML frontmatter:
 
 ```yaml
@@ -55,12 +55,12 @@ sources:
 
 - Apply the `unslop` skill so prose is plain, direct, and easy to read.
 - Attach `[source: original-file.md]` to every factual claim.
-- Add bidirectional relative Markdown links (`[Related Page](./related-page.md)`) between connected pages.
+- Add bidirectional relative Markdown links between connected pages. Use `./related-page.md` within an area and `../other-area/related-page.md` across areas.
 - **Contradictions:** Never overwrite an existing claim silently. Keep both claims under a `> CONTRADICTION:` callout citing both sources, and set `status: needs_update` on the affected page.
 
 ### 4. Update index and log
 
-1. Update `knowledge/index.md` with one-line summaries, current status, and source counts for every created or updated page.
+1. Update each affected `knowledge/<area>/index.md` with topic summaries, status, and source counts. Register new areas in `knowledge/index.md`.
 2. Append an `ingest` entry to `knowledge/log.md` (never edit old entries).
 
 ### 5. Archive the original source

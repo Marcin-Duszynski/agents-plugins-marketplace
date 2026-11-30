@@ -20,7 +20,7 @@ Write the report in the language the brain uses.
 ### 1. Read the full state
 
 Read:
-- `knowledge/index.md` and all Markdown pages in `knowledge/` (excluding `index.md` and `log.md`)
+- `knowledge/AGENTS.md`, `knowledge/index.md`, all area indexes, and topic pages recursively in `knowledge/`, including legacy root-level pages. Treat `AGENTS.md`, indexes, and logs as metadata, not factual topic pages.
 - File listing of `system/raw/`
 - `projects/index.md` and each active project's `brief.md` and top of `log.md`
 
@@ -33,7 +33,7 @@ If `knowledge/` and `projects/` are both empty, say so clearly and stop.
 | 1. Broken links | `ERROR` | Any relative Markdown link `[Label](./target.md)` pointing to a missing file |
 | 2. Contradictions | `ERROR` | Unresolved `> CONTRADICTION:` blocks, pages with `status: needs_update`, or two pages making conflicting claims |
 | 3. Uncited claims & missing raw files | `ERROR` | Factual claims in `knowledge/` missing `[source: ...]`, or citations referencing a filename not present in `system/raw/` |
-| 4. Index drift | `WARN` | Pages in `knowledge/` or folders in `projects/` missing from their `index.md`, or index rows pointing to files that do not exist |
+| 4. Index drift | `WARN` | Areas missing from the main knowledge index, topics missing from their area index, project folders missing from the project index, or index links with missing targets |
 | 5. Stale projects & pages | `WARN` | Active projects with no `log.md` entry in over 30 days, or knowledge pages older than 6 months / orphan pages with zero incoming links |
 
 Every finding must name the exact file path and a concrete next action.

@@ -31,7 +31,7 @@ Using the starter templates in `references/templates/`, create only the folders 
 
 - `inbox/`
 - `projects/index.md` and `projects/AGENTS.md`
-- `knowledge/index.md`, `knowledge/log.md`, and `knowledge/AGENTS.md`
+- `knowledge/index.md`, `knowledge/log.md`, and `knowledge/AGENTS.md`. Leave area creation to the first ingest. On re-runs, preserve existing pages and folders; propose any migration separately for approval.
 - `outputs/`
 - `system/brain.md`, `system/limits.md`, and `system/raw/`
 - Root `AGENTS.md` (short global rules, progressive disclosure rule, `unslop` rule, and pointers to `system/`, `projects/AGENTS.md`, and `knowledge/AGENTS.md`)

@@ -65,12 +65,12 @@ Run brain-ingest on the sample notes in inbox/.
 
 ### What to check after ingest
 
-- Open the new page(s) in `knowledge/`:
+- Open the new topic pages in `knowledge/<area>/`:
   - YAML frontmatter has `status: draft`, `last_updated`, and `sources`.
   - Claims include inline `[source: ...]` citations.
   - The date conflict is marked with a `> CONTRADICTION:` callout citing both files rather than silently overwritten.
   - Links to other pages use standard relative Markdown links (`[Page Name](./page-name.md)`) you can Ctrl/Cmd-click in VS Code.
-- Open `knowledge/index.md` and `knowledge/log.md` — both updated automatically.
+- Open `knowledge/index.md`, the selected area index, and `knowledge/log.md`. The indexes link to the new area and topics; the log records the ingest.
 - Open `inbox/` (now empty) and `system/raw/` (now holds the two original untouched files).
 
 ---
