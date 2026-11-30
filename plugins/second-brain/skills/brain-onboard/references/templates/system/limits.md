@@ -4,7 +4,7 @@ Read this before trusting the brain on an important decision. A tidy set of note
 
 ## Data safety
 
-- Only put information into this Digital Brain that your organisation's AI policy allows with your configured model and Copilot plan.
+- Only put information into this Second Brain that your organisation's AI policy allows with your configured model and Copilot plan.
 - Do not paste confidential client data, personal sensitive data, credentials, or secrets into `inbox/`, `system/about.md`, or chat unless your environment is approved for that classification.
 - If in doubt, anonymise names and sensitive details before saving notes.
 

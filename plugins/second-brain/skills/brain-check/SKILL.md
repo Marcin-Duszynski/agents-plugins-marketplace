@@ -12,7 +12,7 @@ Write the report in the language the brain uses.
 ## When to use
 
 - Monthly maintenance check
-- Before relying on the Digital Brain for an important decision
+- Before relying on the Second Brain for an important decision
 - When the user says "check my brain", "run brain-check", or "audit my notes"
 
 ## Workflow

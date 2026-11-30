@@ -1,15 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "digital-brain",
+  "name": "second-brain",
   "version": "1.0.0",
-  "description": "Set up and run a portable 5-folder Digital Brain in VS Code with GitHub Copilot.",
+  "description": "Set up and run a portable 5-folder Second Brain in VS Code with GitHub Copilot.",
   "author": {
     "name": "Marcin-Duszynski",
     "url": "https://github.com/Marcin-Duszynski"
   },
   "license": "MIT",
   "keywords": [
-    "digital-brain",
+    "second-brain",
     "knowledge-base",
     "copilot",
     "skills",

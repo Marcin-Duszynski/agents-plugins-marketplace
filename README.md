@@ -6,13 +6,13 @@ Portable Agent Plugins 1.0 skills for VS Code and GitHub Copilot.
 
 | Plugin | Identifier | What it does |
 |---|---|---|
-| **Digital Brain** | `digital-brain@agents-plugins-marketplace` | Turns any empty folder into a 5-folder Digital Brain with guided onboarding, cited knowledge compilation, lightweight project tracking, health checks, and plain writing. |
+| **Second Brain** | `second-brain@agents-plugins-marketplace` | Turns any empty folder into a 5-folder Second Brain with guided onboarding, cited knowledge compilation, lightweight project tracking, health checks, and plain writing. |
 
-### Skills in `digital-brain`
+### Skills in `second-brain`
 
 | Skill | Use when |
 |---|---|
-| `brain-onboard` | Setting up a new Digital Brain folder or updating your profile |
+| `brain-onboard` | Setting up a new Second Brain folder or updating your profile |
 | `brain-ingest` | Compiling notes from `inbox/` into linked pages in `knowledge/` |
 | `brain-query` | Asking questions across `knowledge/` with source citations and explicit gaps |
 | `brain-project` | Starting or updating a lightweight project in `projects/` |
@@ -35,19 +35,19 @@ Marcin-Duszynski/agents-plugins-marketplace
 > **For workshops and cohorts:** Pin a specific commit SHA so everyone runs the exact same version:
 > `Marcin-Duszynski/agents-plugins-marketplace#<40-char-commit-sha>`
 
-### Step 2: Install `digital-brain`
+### Step 2: Install `second-brain`
 
-1. In **Agent Customizations -> Browse**, find **digital-brain** (`digital-brain@agents-plugins-marketplace`).
+1. In **Agent Customizations -> Browse**, find **second-brain** (`second-brain@agents-plugins-marketplace`).
 2. Click **Install**.
 
 ### Step 3: Open an empty folder and run `brain-onboard`
 
-1. In VS Code, choose **File -> Open Folder...** and pick a new empty folder (for example, `my-digital-brain`).
+1. In VS Code, choose **File -> Open Folder...** and pick a new empty folder (for example, `my-second-brain`).
 2. Open **Copilot Chat**.
 3. Type:
 
 ```text
-Run brain-onboard to set up my Digital Brain.
+Run brain-onboard to set up my Second Brain.
 ```
 
 `brain-onboard` creates the 5-folder layout, configures nested `AGENTS.md` support in `.vscode/settings.json`, walks you through a short profile setup, and offers an optional 2-minute first win with two sample notes.

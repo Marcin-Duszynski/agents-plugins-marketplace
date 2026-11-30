@@ -1,4 +1,4 @@
-# Digital Brain Onboarding Questions
+# Second Brain Onboarding Questions
 
 Ask in this order. In re-run mode, ask only what changed.
 

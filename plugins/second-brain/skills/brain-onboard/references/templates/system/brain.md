@@ -1,4 +1,4 @@
-# Digital Brain — Operating Guide
+# Second Brain — Operating Guide
 
 Read `system/about.md` before answering so you match the user's context and communication style. Read `system/limits.md` before claiming certainty.
 

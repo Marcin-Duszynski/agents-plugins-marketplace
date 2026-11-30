@@ -1,6 +1,6 @@
-# Step-by-Step Lab: Using the Digital Brain Plugin
+# Step-by-Step Lab: Using the Second Brain Plugin
 
-This self-serve lab walks you through all six skills in `digital-brain@agents-plugins-marketplace` in about 25 minutes. No terminal commands or coding experience are needed.
+This self-serve lab walks you through all six skills in `second-brain@agents-plugins-marketplace` in about 25 minutes. No terminal commands or coding experience are needed.
 
 ## What you will practice
 
@@ -16,18 +16,18 @@ This self-serve lab walks you through all six skills in `digital-brain@agents-pl
 ## Before you start
 
 - VS Code is open with GitHub Copilot Chat signed in.
-- You have installed `digital-brain@agents-plugins-marketplace` (see [README.md](../README.md)).
+- You have installed `second-brain@agents-plugins-marketplace` (see [README.md](../README.md)).
 - **Data-safety rule:** Only use fictional notes or information your organisation allows with your configured Copilot model. Never paste confidential client data, sensitive personal data, or secrets.
 
 ---
 
 ## Step 1: Set up your folder with `brain-onboard`
 
-1. In VS Code, choose **File -> Open Folder...** and open a brand-new empty folder (for example, `my-digital-brain`).
+1. In VS Code, choose **File -> Open Folder...** and open a brand-new empty folder (for example, `my-second-brain`).
 2. Open **Copilot Chat** and paste:
 
 ```text
-Run brain-onboard to set up my Digital Brain.
+Run brain-onboard to set up my Second Brain.
 ```
 
 3. Read the data-safety notice Copilot displays before answering any profile questions.
@@ -136,7 +136,7 @@ After reading the brief or dated update, say "The documents look correct." Copil
 1. Paste:
 
 ```text
-Run brain-check across my Digital Brain.
+Run brain-check across my Second Brain.
 ```
 
 ### What to check
@@ -166,7 +166,7 @@ Use unslop to rewrite this stakeholder update in plain English:
 
 ## Troubleshooting
 
-- **Copilot does not recognize `brain-onboard`:** Open **Agent Customizations -> Installed** in VS Code and confirm `digital-brain` is installed and enabled. Restart the Chat session if you just installed it.
+- **Copilot does not recognize `brain-onboard`:** Open **Agent Customizations -> Installed** in VS Code and confirm `second-brain` is installed and enabled. Restart the Chat session if you just installed it.
 - **Nested `AGENTS.md` rules are ignored:** Check `.vscode/settings.json` and confirm `"chat.useNestedAgentsMdFiles": true` is present.
 - **Want to refresh your profile later?** Run `brain-onboard` again in the same folder. It checks for outdated template rules, summarizes `system/about.md`, and updates only what you approve.
-- **Updated the plugin in an existing Digital Brain?** Run `brain-onboard` again in that folder. It compares your instruction and system files against the latest templates and asks for approval before applying targeted updates.
+- **Updated the plugin in an existing Second Brain?** Run `brain-onboard` again in that folder. It compares your instruction and system files against the latest templates and asks for approval before applying targeted updates.

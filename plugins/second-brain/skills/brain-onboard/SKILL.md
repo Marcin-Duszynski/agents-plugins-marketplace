@@ -1,20 +1,20 @@
 ---
 name: brain-onboard
-description: Set up a new 5-folder Digital Brain workspace, configure AGENTS.md and VS Code nested instructions, create or update system/about.md, check existing workspaces for outdated template rules, and optionally run a 2-minute guided first win.
+description: Set up a new 5-folder Second Brain workspace, configure AGENTS.md and VS Code nested instructions, create or update system/about.md, check existing workspaces for outdated template rules, and optionally run a 2-minute guided first win.
 ---
 
 # Brain Onboard
 
-Turn an empty or existing folder into a working 5-folder Digital Brain in under 10 minutes.
+Turn an empty or existing folder into a working 5-folder Second Brain in under 10 minutes.
 
 Run the conversation in the language the user writes in. Keep folder names and system files in English.
 
 ## When to use
 
-- Setting up a new Digital Brain in an empty folder
-- Adding Digital Brain scaffolding to an existing folder
+- Setting up a new Second Brain in an empty folder
+- Adding Second Brain scaffolding to an existing folder
 - Updating `system/about.md` when the user's role, preferences, or goals change
-- Updating an existing Digital Brain's instruction or system files after a plugin update
+- Updating an existing Second Brain's instruction or system files after a plugin update
 
 ## Workflow
 
@@ -23,8 +23,8 @@ Run the conversation in the language the user writes in. Keep folder names and s
 Check the current workspace root before creating or editing anything. Classify it into one of three cases:
 
 1. **Empty folder:** Proceed directly to Step 2.
-2. **Non-empty folder with no `system/about.md`:** Tell the user what is already in the folder, confirm they want to add the Digital Brain folders alongside existing files, and promise not to overwrite any existing files. Wait for confirmation before proceeding.
-3. **Existing Digital Brain (`system/about.md` already exists):** Do not overwrite existing notes. Ensure any missing Digital Brain folders or starter files exist, check `.vscode/settings.json`, and jump to **Re-run mode** in Step 5.
+2. **Non-empty folder with no `system/about.md`:** Tell the user what is already in the folder, confirm they want to add the Second Brain folders alongside existing files, and promise not to overwrite any existing files. Wait for confirmation before proceeding.
+3. **Existing Second Brain (`system/about.md` already exists):** Do not overwrite existing notes. Ensure any missing Second Brain folders or starter files exist, check `.vscode/settings.json`, and jump to **Re-run mode** in Step 5.
 
 ### Step 2: Scaffold the 5-folder brain and AGENTS.md
 
@@ -94,7 +94,7 @@ Ask: *"Does this look right? Say 'save' or tell me what to adjust."* Write `syst
 
 After saving `system/about.md`, offer:
 
-> Your Digital Brain is ready. Want a 2-minute guided first win? I can drop two short sample notes into `inbox/` so you can try `brain-ingest` (including contradiction detection) and `brain-query` right away.
+> Your Second Brain is ready. Want a 2-minute guided first win? I can drop two short sample notes into `inbox/` so you can try `brain-ingest` (including contradiction detection) and `brain-query` right away.
 
 If the user says yes:
 1. Render the two templates in `references/samples/` into new files in `inbox/`, using the date rules below. Keep the sample filenames. If either target exists, ask before generating another pair. Never overwrite or re-date existing notes or archived sources.

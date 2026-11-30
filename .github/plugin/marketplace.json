@@ -10,14 +10,14 @@
   },
   "plugins": [
     {
-      "name": "digital-brain",
-      "description": "A portable 5-folder Digital Brain with guided onboarding, inbox ingestion, cited queries, lightweight project tracking, health checks, and plain-writing skills.",
+      "name": "second-brain",
+      "description": "A portable 5-folder Second Brain with guided onboarding, inbox ingestion, cited queries, lightweight project tracking, health checks, and plain-writing skills.",
       "version": "1.0.0",
-      "source": "./plugins/digital-brain",
+      "source": "./plugins/second-brain",
       "category": "productivity",
       "tags": [
         "knowledge-base",
-        "digital-brain",
+        "second-brain",
         "notes",
         "projects",
         "writing"

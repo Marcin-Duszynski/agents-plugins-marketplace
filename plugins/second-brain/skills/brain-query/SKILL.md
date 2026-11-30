@@ -13,7 +13,7 @@ Answer in the language the user asks in.
 
 - The user asks a question across their compiled notes in `knowledge/`
 - The user wants a briefing, synthesis, or comparison built from ingested sources
-- The user asks what their Digital Brain is missing on a topic
+- The user asks what their Second Brain is missing on a topic
 
 ## Workflow
 
@@ -26,7 +26,7 @@ Read `knowledge/AGENTS.md`, then `knowledge/index.md` and relevant `knowledge/<a
 - Apply the `unslop` skill so the answer is plain, active, and direct.
 - Attach `[source: file-name.md]` to every claim drawn from `knowledge/`.
 - Surface any `> CONTRADICTION:` markers found on the source pages instead of hiding them.
-- **Outside knowledge:** If you add general context not present in `knowledge/`, label it explicitly as *Outside knowledge (not in your Digital Brain):*.
+- **Outside knowledge:** If you add general context not present in `knowledge/`, label it explicitly as *Outside knowledge (not in your Second Brain):*.
 - If `knowledge/` has nothing relevant, say so clearly rather than inventing citations.
 
 ### 3. Save substantial answers to `outputs/`

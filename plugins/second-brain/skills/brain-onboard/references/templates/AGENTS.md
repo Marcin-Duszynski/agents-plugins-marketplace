@@ -1,6 +1,6 @@
-# Digital Brain — Agent Instructions
+# Second Brain — Agent Instructions
 
-This workspace is a 5-folder Digital Brain. Read the system files before acting, and follow folder-specific rules when working in `projects/` or `knowledge/`.
+This workspace is a 5-folder Second Brain. Read the system files before acting, and follow folder-specific rules when working in `projects/` or `knowledge/`.
 
 ## Progressive disclosure
 
