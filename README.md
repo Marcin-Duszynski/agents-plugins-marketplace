@@ -32,9 +32,6 @@ Portable Agent Plugins 1.0 skills for VS Code and GitHub Copilot.
 Marcin-Duszynski/agents-plugins-marketplace
 ```
 
-> **For workshops and cohorts:** Pin a specific commit SHA so everyone runs the exact same version:
-> `Marcin-Duszynski/agents-plugins-marketplace#<40-char-commit-sha>`
-
 ### Step 2: Install `second-brain`
 
 1. In **Agent Customizations -> Browse**, find **second-brain** (`second-brain@agents-plugins-marketplace`).
