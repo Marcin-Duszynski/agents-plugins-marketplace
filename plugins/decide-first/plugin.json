@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "decide-first",
+  "version": "1.0.0",
+  "description": "Clarify requirements before work starts and audit specs like a hostile contractor. Separates facts from assumptions, limits questions to 5, and adds acceptance scenarios.",
+  "author": {
+    "name": "Marcin-Duszynski",
+    "url": "https://github.com/Marcin-Duszynski"
+  },
+  "license": "MIT",
+  "keywords": [
+    "requirements",
+    "specifications",
+    "decision-making",
+    "copilot",
+    "skills",
+    "business-analysis",
+    "review"
+  ]
+}

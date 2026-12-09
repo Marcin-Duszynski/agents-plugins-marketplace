@@ -1,65 +1,33 @@
 # Agents Plugins Marketplace
 
-Portable Agent Plugins 1.0 skills for VS Code and GitHub Copilot.
+Portable Agent Plugins 1.0 skills for VS Code, GitHub Copilot, and AI chats.
 
-## Plugins
+[English](#english) | [Polski](#polski)
 
-| Plugin | Identifier | What it does |
-|---|---|---|
-| **Second Brain** | `second-brain@agents-plugins-marketplace` | Turns any empty folder into a 5-folder Second Brain with guided onboarding, cited knowledge compilation, lightweight project tracking, health checks, and plain writing. |
+---
 
-### Skills in `second-brain`
+## English
 
-| Skill | Use when |
-|---|---|
-| `brain-onboard` | Setting up a new Second Brain folder or updating your profile |
-| `brain-ingest` | Compiling notes from `inbox/` into linked pages in `knowledge/` |
-| `brain-query` | Asking questions across `knowledge/` with source citations and explicit gaps |
-| `brain-project` | Starting or updating a lightweight project in `projects/` |
-| `brain-check` | Running a non-mutating 5-point health check across `knowledge/` and `projects/` |
-| `unslop` | Removing AI clichés so notes, briefings, and updates read like a human wrote them |
+### Plugins
 
-## Install in VS Code (3 steps, no terminal needed)
+| Plugin | Identifier | What it does | Docs |
+|---|---|---|---|
+| **Second Brain** | `second-brain@agents-plugins-marketplace` | Turns any empty folder into a 5-folder Second Brain with onboarding, cited knowledge compilation, project tracking, health checks, and plain writing. | [EN](plugins/second-brain/README.md) · [PL](plugins/second-brain/README.pl.md) |
+| **Decide First** | `decide-first@agents-plugins-marketplace` | Clarifies requirements before work starts (facts, assumptions, max 5 questions, 5 acceptance scenarios) and audits finished specs like a hostile contractor. | [EN](plugins/decide-first/README.md) · [PL](plugins/decide-first/README.pl.md) |
 
-### Step 1: Add the marketplace in VS Code
+### Add this marketplace in VS Code
 
-1. Open **VS Code**.
-2. Open the **Agent Customizations** editor (from the Chat view menu or Command Palette: `Chat: Open Agent Customizations`).
-3. Go to **Browse** -> **Configure Marketplaces** -> **Add Marketplace**.
-4. Enter this repository:
+1. Open **VS Code** -> **Agent Customizations** (`Chat: Open Agent Customizations`).
+2. Go to **Browse -> Configure Marketplaces -> Add Marketplace** and enter:
 
 ```text
 Marcin-Duszynski/agents-plugins-marketplace
 ```
 
-### Step 2: Install `second-brain`
+3. Install the plugin you need (`second-brain` or `decide-first`), or open a plugin's README above for ChatGPT / Microsoft Copilot setup.
 
-1. In **Agent Customizations -> Browse**, find **second-brain** (`second-brain@agents-plugins-marketplace`).
-2. Click **Install**.
-
-### Step 3: Open an empty folder and run `brain-onboard`
-
-1. In VS Code, choose **File -> Open Folder...** and pick a new empty folder (for example, `my-second-brain`).
-2. Open **Copilot Chat**.
-3. Type:
-
-```text
-Run brain-onboard to set up my Second Brain.
-```
-
-`brain-onboard` creates the 5-folder layout, configures nested `AGENTS.md` support in `.vscode/settings.json`, walks you through a short profile setup, and offers an optional 2-minute first win with two sample notes.
-
-## Knowledge areas
-
-Store topics in `knowledge/<area>/<topic>.md`, for example `knowledge/delivery/uat-planning.md`. The main `knowledge/index.md` lists areas. Each area has its own `index.md` with topic links. Area folder names are in English. Areas are created when needed, not during setup. Existing root-level pages stay in place until you approve a move.
-
-## Hands-on walkthrough
-
-Follow the [Step-by-Step Lab](docs/step-by-step-lab.md) (~25 minutes, no terminal needed) to practice all six skills end to end using the bundled sample notes.
-
-## Alternative: Configure via `settings.json`
-
-If you prefer editing VS Code User Settings directly, open **Preferences: Open User Settings (JSON)** and add:
+<details>
+<summary>Alternative: VS Code <code>settings.json</code></summary>
 
 ```json
 {
@@ -69,7 +37,31 @@ If you prefer editing VS Code User Settings directly, open **Preferences: Open U
 }
 ```
 
-If your VS Code version shows a `chat.plugins.enabled` setting, set `"chat.plugins.enabled": true` as well.
+</details>
+
+---
+
+## Polski
+
+### Pluginy
+
+| Plugin | Identyfikator | Co robi | Dokumentacja |
+|---|---|---|---|
+| **Second Brain** | `second-brain@agents-plugins-marketplace` | Zamienia dowolny pusty folder w 5-folderowy Second Brain z onboardingiem, kompilacją notatek ze źródłami, prowadzeniem projektów, audytem i prostym pisaniem. | [PL](plugins/second-brain/README.pl.md) · [EN](plugins/second-brain/README.md) |
+| **Decide First** | `decide-first@agents-plugins-marketplace` | Doprecyzowuje wymagania przed startem prac (fakty, założenia, maks. 5 pytań, 5 scenariuszy odbioru) i sprawdza gotowe specyfikacje oczami złośliwego wykonawcy. | [PL](plugins/decide-first/README.pl.md) · [EN](plugins/decide-first/README.md) |
+
+### Dodaj marketplace w VS Code
+
+1. Otwórz **VS Code** -> **Agent Customizations** (`Chat: Open Agent Customizations`).
+2. Wejdź w **Browse -> Configure Marketplaces -> Add Marketplace** i wpisz:
+
+```text
+Marcin-Duszynski/agents-plugins-marketplace
+```
+
+3. Zainstaluj wybrany plugin (`second-brain` lub `decide-first`). Instrukcje dla ChatGPT i Microsoft Copilot znajdziesz w dokumentacji pluginu powyżej.
+
+---
 
 ## License
 

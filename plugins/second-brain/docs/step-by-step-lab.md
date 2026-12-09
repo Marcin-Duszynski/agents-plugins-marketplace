@@ -1,3 +1,5 @@
+[English](step-by-step-lab.md) | [Polski](step-by-step-lab.pl.md)
+
 # Step-by-Step Lab: Using the Second Brain Plugin
 
 This self-serve lab walks you through all six skills in `second-brain@agents-plugins-marketplace` in about 25 minutes. No terminal commands or coding experience are needed.

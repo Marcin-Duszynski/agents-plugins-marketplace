@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Portable Agent Plugins 1.0 skills for GitHub Copilot and VS Code.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -21,6 +21,20 @@
         "notes",
         "projects",
         "writing"
+      ]
+    },
+    {
+      "name": "decide-first",
+      "description": "Clarify requirements before work starts and audit specs like a hostile contractor. Separates facts from assumptions, limits questions to 5, and adds acceptance scenarios.",
+      "version": "1.0.0",
+      "source": "./plugins/decide-first",
+      "category": "productivity",
+      "tags": [
+        "requirements",
+        "specifications",
+        "decision-making",
+        "review",
+        "business-analysis"
       ]
     }
   ]
