@@ -16,6 +16,6 @@ W czacie bez obsługi pluginów załącz [SKILL.md](skills/ui-unslop/SKILL.md), 
 
 ## Jak sprawdzić wyniki
 
-Każde polecenie z [evals.json](skills/ui-unslop/evals/evals.json) wypróbuj w nowym czacie ze skillem. Podaj tylko polecenie. Porównaj odpowiedź lub zmiany w kodzie ze wszystkimi kryteriami danego przypadku.
+Każde polecenie z [evals.json](skills/ui-unslop/evals/evals.json) wypróbuj w nowym czacie ze skillem. Podaj tylko polecenie. Porównaj odpowiedź lub zmiany w kodzie ze wszystkimi kryteriami danego przypadku. W przypadkach z polem `should_trigger` pozwól agentowi samodzielnie wybrać skill. Porównaj historię wywołań z wartością tego pola.
 
 Inspiracją był tekst [LLM UI Smells & How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) autorstwa birep. Skill korzysta z lokalnych reguł.

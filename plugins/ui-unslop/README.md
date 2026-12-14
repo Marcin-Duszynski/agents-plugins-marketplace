@@ -16,6 +16,6 @@ In a chat without plugin support, attach [SKILL.md](skills/ui-unslop/SKILL.md) a
 
 ## Evaluate
 
-Try each prompt in [evals.json](skills/ui-unslop/evals/evals.json) in a fresh chat with the skill. Supply only the prompt. Compare the reply or patch with every expectation for that case.
+Try each prompt in [evals.json](skills/ui-unslop/evals/evals.json) in a fresh chat with the skill. Supply only the prompt. Compare the reply or patch with every expectation for that case. For cases with `should_trigger`, let the agent choose its skills. Check the invocation log against that value.
 
 The review criteria draw on [LLM UI Smells & How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) by birep. The skill uses local rules and does not fetch the gist.

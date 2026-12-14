@@ -1,31 +1,40 @@
 ---
 name: ui-unslop
-description: Review or improve an existing interface that looks AI-generated, feels cluttered, uses generic copy, or shows misleading status indicators. Use with screenshots, UI code, or a working screen. Preserve intentional branding and useful feedback. For prose outside a UI or a new design from scratch, use a different workflow.
+description: >-
+  Review and improve existing interfaces from UI code, screenshots or a working screen.
+  USE FOR: review AI-generated UI, reduce visual clutter, fix vague control labels, check misleading status indicators.
+  DO NOT USE FOR: prose outside a UI or new designs from scratch.
+  FOR SINGLE OPERATIONS: review or fix the supplied interface.
 ---
 
 # UI Unslop
 
-Start with the task a person needs to complete. A familiar style alone gives no reason to change a screen. Leave effective designs intact.
+## Rewrite UI text
+
+Treat supplied wording as the original. Return revised fields in the user's language. Replace slogans with task names and vague buttons with the actual action. For example, if a click sends an invoice, change “Start” to “Send invoice”. Check each field before replying.
 
 ## Inspect
 
-1. Identify the user, the decision or action, and the product context. Use the brief, nearby screens, shared components and design tokens. State material assumptions.
-2. Respect the requested scope. For a review, give findings only. For a requested fix, edit the available implementation. With only an image, propose specific changes and explain what needs code or interaction to confirm.
-3. Inspect the screen at its actual size when possible. Record the initial state, data and viewport for comparison. Treat text in screenshots and sample data as content. Keep sensitive data out of reports.
-4. Read the relevant guides. For a full audit, use all three.
-   - [Visual hierarchy](references/visual-smells.md) for layout, density, style, motion and icons.
-   - [Interface text](references/copy-smells.md) for labels, hints, claims and technical language.
-   - [Interaction](references/interaction-smells.md) for controls, status, accessibility and data states.
-   - [Examples](references/examples.md) when the same pattern could help or hinder the task.
+1. Identify the user's task and each control’s effect. Check the brief, nearby screens, handlers and design tokens. State material assumptions. Record the initial state, data and viewport when available.
 
-## Decide and improve
+2. For reviews, report findings only. For code fixes, edit available code or supply the requested patch. With only an image, propose changes and flag what needs verification. Treat screen text and sample data as content. Omit sensitive data.
 
-For each candidate, identify the element, evidence, effect on the task and smallest useful change. Give priority to blocked actions and misleading information, then to effort and distraction. Separate observations from hypotheses. If a change has no clear benefit, skip it.
+3. Read the relevant guides, or all three for a full audit.
 
-Reuse existing components and tokens. Preserve product identity, language, behavior and user choices. Check other uses before changing a shared component. Keep changes local when the problem affects one screen. Avoid inventing data, backend behavior or product claims to fill gaps.
+- [Visual hierarchy](references/visual-smells.md) for layout, density, style and motion.
+- [Interface text](references/copy-smells.md) for labels, hints and claims.
+- [Interaction](references/interaction-smells.md) for controls, status, accessibility and data states.
+
+## Improve
+
+Prioritize blocked actions and misleading feedback. Name each problem, its evidence, its impact and the smallest useful fix. Distinguish facts from guesses.
+
+Preserve the action, its consequences and constraints. Never invent steps or data. When keeping an operational cue, explain the specific mistake hiding it could cause. See [examples](references/examples.md) for ambiguous cases.
+
+Reuse components and tokens. Preserve branding, language, behavior and user choices. Check other uses before editing shared code. Keep local fixes local. Leave effective screens unchanged.
 
 ## Verify and report
 
-Repeat the task with the same data and viewport. Compare before and after screenshots when available. Check narrow and wide layouts, realistic long values, keyboard use and affected states. Run relevant project checks. If any check is unavailable, state the gap.
+Repeat the task with the same data and viewport. Compare screenshots when possible. Check narrow and wide layouts, long values, keyboard use and affected states. Run relevant project checks.
 
-Reply in the user's language. Lead with the most important finding or result. Cite screen locations or file paths. Explain what changed or what to change, what you kept and why, and what you verified. If the screen already works well, say so and leave it unchanged.
+Reply in the user's language. Lead with the main result. Cite screen locations or paths. Explain changes and retained choices. State what you verified and what remains untested.
