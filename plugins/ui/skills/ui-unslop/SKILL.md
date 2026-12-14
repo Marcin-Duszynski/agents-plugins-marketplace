@@ -29,7 +29,7 @@ Treat supplied wording as the original. Return revised fields in the user's lang
 
 Prioritize blocked actions and misleading feedback. Name each problem, its evidence, its impact and the smallest useful fix. Distinguish facts from guesses.
 
-Preserve the action, its consequences and constraints. Never invent steps or data. When keeping an operational cue, explain the specific mistake hiding it could cause. See [examples](references/examples.md) for ambiguous cases.
+Preserve the action, its consequences and constraints. Never invent steps or data. Keep environment and region labels visible. State the risk of running commands against the wrong target if hidden. See [examples](references/examples.md).
 
 Reuse components and tokens. Preserve branding, language, behavior and user choices. Check other uses before editing shared code. Keep local fixes local. Leave effective screens unchanged.
 

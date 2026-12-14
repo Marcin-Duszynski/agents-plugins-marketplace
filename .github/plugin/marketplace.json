@@ -40,7 +40,7 @@
     {
       "name": "ui",
       "description": "Review and improve AI-generated interfaces. Fix misleading feedback, clutter and unclear labels while preserving brand identity and accessibility.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "./plugins/ui",
       "category": "productivity",
       "tags": [

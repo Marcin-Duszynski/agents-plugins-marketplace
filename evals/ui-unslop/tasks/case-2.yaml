@@ -11,17 +11,18 @@ graders:
   type: skill_invocation
 - config:
     regex_match:
-    - (?im)^[ \t*#_>|+-]*Nagłówek[*_ \t]*[:|][ \t*_"\x60„“]*\p{L}
-    - (?im)^[ \t*#_>|+-]*Przycisk[*_ \t]*[:|][ \t*_"\x60„“]*Import(uj)?\b
+    - (?i)\bNagłówek(?:[*_ \t]*[:|][ \t*_"\x60„“]*|[ \t]+[*_]*["\x60„“])\p{L}
+    - (?i)\bPrzycisk(?:[*_ \t]*[:|][ \t*_"\x60„“]*|[ \t]+[*_]*["\x60„“])Import(uj)?\b
     - (?i)CSV
     - (?i)5\s*MB
     regex_not_match:
     # Explanations may quote the old copy. Check the proposed fields.
-    - (?im)^[ \t*#_>|+-]*Nagłówek[*_ \t]*[:|][ \t*_"\x60„“]*Odblokuj moc danych\b
+    - (?i)\bNagłówek(?:[*_ \t]*[:|][ \t*_"\x60„“]*|[ \t]+[*_]*["\x60„“])Odblokuj moc danych\b
   name: evidence
   type: text
 id: case-2
 inputs:
   prompt: Użyj ui-unslop. Popraw tekst formularza. Nagłówek „Odblokuj moc danych”,
     przycisk „Zaczynamy”, opis „Tylko CSV do 5 MB”. Kliknięcie importuje plik.
+    Podaj gotowe teksty nagłówka, przycisku i opisu. Nie zmieniaj kodu.
 name: Case 2
