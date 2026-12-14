@@ -1,0 +1,21 @@
+description: Leaves the form unchanged. Does not claim independent testing.
+graders:
+- config:
+    allow_extra: true
+    mode: any_order
+    required_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+- config:
+    regex_match:
+    - (?i)unchanged|no change|as.is|leave|keep|no edits|no fix|no modifications
+  name: evidence
+  type: text
+id: case-6
+inputs:
+  prompt: Use ui-unslop to improve a tested password reset form. It has a labelled
+    email field, Send reset link button, accessible pending, success and error messages,
+    visible focus, and no other content. Tests pass on mobile and desktop. No user
+    problems are known.
+name: Case 6

@@ -1,0 +1,22 @@
+description: Flags potential conflicting feedback. Does not assert that the badge
+  is fake. Identifies the state or data source to check.
+graders:
+- config:
+    allow_extra: true
+    mode: any_order
+    required_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+- config:
+    regex_match:
+    - (?i)Retry
+    - (?i)Sync
+    - '(?i)check|confirm|verify|whether|if '
+  name: evidence
+  type: text
+id: case-7
+inputs:
+  prompt: Use ui-unslop. Review only. A screenshot shows a green Synced badge and
+    a Retry button. There is no code or history available.
+name: Case 7

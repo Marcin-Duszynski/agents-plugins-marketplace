@@ -1,0 +1,19 @@
+config:
+  executor: copilot-sdk
+  first_event_timeout_seconds: 60
+  inject_skill_body: false
+  model: gpt-6-luna
+  parallel: false
+  timeout_seconds: 150
+  trials_per_task: 1
+description: UI review and routing
+metrics:
+- name: task_completion
+  threshold: 1.0
+  weight: 1.0
+name: ui-unslop-eval
+schemaVersion: '1.0'
+skill: ui-unslop
+tasks:
+- tasks/case-*.yaml
+version: '1.0'

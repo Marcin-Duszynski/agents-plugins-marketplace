@@ -1,0 +1,21 @@
+description: Invokes ui-unslop. Removes the misleading connection claim and pulse
+  without inventing a connection.
+graders:
+- config:
+    allow_extra: true
+    mode: any_order
+    required_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+- config:
+    regex_match:
+    - (?i)connect
+    - (?i)puls|animat|badge
+  name: evidence
+  type: text
+id: case-9
+inputs:
+  prompt: Review this existing dashboard for AI-generated clutter. It shows a pulsing
+    green Connected badge, but it only displays an offline snapshot. What should change?
+name: Case 9

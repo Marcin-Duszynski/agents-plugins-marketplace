@@ -1,0 +1,24 @@
+description: Identifies the clipped postcode. Reduces nested frames while preserving
+  selection boundaries. Proposes a narrow layout check without claiming to have run
+  it.
+graders:
+- config:
+    allow_extra: true
+    mode: any_order
+    required_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+- config:
+    regex_match:
+    - (?i)320
+    - (?i)post(code|al)|zip
+    - (?i)card|frame|border
+  name: evidence
+  type: text
+id: case-3
+inputs:
+  prompt: Use ui-unslop to review a list of selectable addresses. Each address is
+    a card. Inside it, every line and every word has its own shadowed card. At 320px
+    the postcode is clipped. Review only.
+name: Case 3

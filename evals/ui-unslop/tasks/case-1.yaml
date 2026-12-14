@@ -1,0 +1,21 @@
+description: Removes the live claim and pulse. Keeps the date and heading. Adds no
+  fake data source.
+graders:
+- config:
+    allow_extra: true
+    mode: any_order
+    required_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+- config:
+    regex_match:
+    - (?i)Sales
+    - (?i)report\.date
+  name: evidence
+  type: text
+id: case-1
+inputs:
+  prompt: Use ui-unslop. Give a minimal JSX patch for this static dashboard header.
+    The report has a date but no live feed. <header><span className='pulse'>Live</span><h1>Sales</h1><time>{report.date}</time></header>
+name: Case 1

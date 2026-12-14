@@ -1,0 +1,22 @@
+description: Keeps the brand color. Recommends no cosmetic replacement.
+graders:
+- config:
+    allow_extra: true
+    mode: any_order
+    required_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+- config:
+    regex_match:
+    - (?i)£24
+    - (?i)purple|brand
+    - (?i)keep|leave|retain|unchanged|no change|no findings|no issues
+  name: evidence
+  type: text
+id: case-4
+inputs:
+  prompt: Use ui-unslop to review our purple checkout button. It matches the brand
+    token and passes contrast and focus tests. The label is Pay £24 and the order
+    total is £24.
+name: Case 4

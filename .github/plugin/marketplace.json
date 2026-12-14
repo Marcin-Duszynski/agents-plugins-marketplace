@@ -38,10 +38,10 @@
       ]
     },
     {
-      "name": "ui-unslop",
+      "name": "ui",
       "description": "Review and improve AI-generated interfaces. Fix misleading feedback, clutter and unclear labels while preserving brand identity and accessibility.",
       "version": "1.0.1",
-      "source": "./plugins/ui-unslop",
+      "source": "./plugins/ui",
       "category": "productivity",
       "tags": [
         "ui",

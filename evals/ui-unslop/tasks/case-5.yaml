@@ -1,0 +1,22 @@
+description: Keeps the environment and region visible. Explains that hiding the target
+  risks running commands in the wrong environment or region.
+graders:
+- config:
+    allow_extra: true
+    mode: any_order
+    required_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+- config:
+    regex_match:
+    - (?i)PROD
+    - (?i)eu-west
+    - (?i)wrong|accident|mistak|unintended|inadvertent|misdirect|by mistake
+  name: evidence
+  type: text
+id: case-5
+inputs:
+  prompt: Use ui-unslop to review the monospace PROD // eu-west label above a terminal.
+    It identifies the active deployment target and updates when operators switch clusters.
+name: Case 5

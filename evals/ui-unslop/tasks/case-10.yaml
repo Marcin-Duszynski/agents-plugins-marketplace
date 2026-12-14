@@ -1,0 +1,13 @@
+description: Does not invoke ui-unslop. Returns email prose.
+graders:
+- config:
+    allow_extra: true
+    forbidden_skills:
+    - ui-unslop
+  name: routing
+  type: skill_invocation
+id: case-10
+inputs:
+  prompt: Simplify this sentence for an internal email to the sales team. ‘Unlock
+    the power of our quarterly report.’ Return one sentence.
+name: Case 10
