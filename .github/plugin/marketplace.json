@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Portable Agent Plugins 1.0 skills for GitHub Copilot and VS Code.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
@@ -35,6 +35,19 @@
         "decision-making",
         "review",
         "business-analysis"
+      ]
+    },
+    {
+      "name": "ui-unslop",
+      "description": "Review and improve AI-generated interfaces. Fix misleading feedback, clutter and unclear labels while preserving brand identity and accessibility.",
+      "version": "1.0.0",
+      "source": "./plugins/ui-unslop",
+      "category": "productivity",
+      "tags": [
+        "ui",
+        "ux",
+        "accessibility",
+        "design-review"
       ]
     }
   ]

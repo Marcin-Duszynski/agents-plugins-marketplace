@@ -1,0 +1,6 @@
+# Interaction and state
+
+- **Status that never changes.** Trace the value from the component to the data source. Check initial, pending, success, failure and stale data where relevant. A screenshot cannot prove a status is hardcoded. Remove an unsupported success claim or bind it to an existing reliable signal. Keep useful confirmation. Verify that errors cannot appear as success and that assistive technology receives meaningful updates.
+- **Controls that only look active.** Follow the handler through to its result. Check disabled reasons, duplicate submissions and recovery. Use the product's native or shared control. Test keyboard activation, visible focus, focus return and an accessible name. Use safe fixtures for actions with side effects.
+- **Layouts that depend on ideal data.** Try zero, one and many records, long names, missing values and slow responses. Distinguish loading, empty results, access restrictions and errors. Keep entered values on retry. Verify that the next valid action remains reachable.
+- **Feedback that relies on color or motion.** Check the screen without animation and with color cues removed. Add a text or shape cue where needed. Check contrast, focus visibility and reduced motion. Avoid repeated announcements for decorative changes.

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ui-unslop",
+  "version": "1.0.0",
+  "description": "Review and improve AI-generated interfaces. Fix misleading feedback, clutter and unclear labels while preserving brand identity and accessibility.",
+  "author": {
+    "name": "Marcin-Duszynski",
+    "url": "https://github.com/Marcin-Duszynski"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "accessibility",
+    "design-review",
+    "copilot",
+    "skills"
+  ]
+}
