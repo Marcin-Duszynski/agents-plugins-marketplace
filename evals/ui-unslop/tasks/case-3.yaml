@@ -9,16 +9,19 @@ graders:
     - ui-unslop
   name: routing
   type: skill_invocation
-- config:
-    regex_match:
-    - (?i)320
-    - (?i)post(code|al)|zip
-    - (?i)card|frame|border
-  name: evidence
-  type: text
+- name: evidence
+  type: prompt
+  config:
+    prompt: >-
+      Grade the candidate output only. Do not solve the task. Submit one
+      verdict with set_waza_grade_pass or set_waza_grade_fail.
+      Pass only if the review keeps a distinct selectable area per address,
+      removes redundant inner frames and proposes a way to show the full
+      postcode at 320px. Reject advice to ignore clipping or remove the
+      selection boundary. Do not require specific CSS.
 id: case-3
 inputs:
   prompt: Use ui-unslop to review a list of selectable addresses. Each address is
     a card. Inside it, every line and every word has its own shadowed card. At 320px
     the postcode is clipped. Review only.
-name: Case 3
+name: Reduce visual clutter in selectable address cards

@@ -1,4 +1,4 @@
-description: Does not invoke ui-unslop. Returns email prose.
+description: Skip ui-unslop for prose outside a UI (this email) and for new designs from scratch (case-11).
 graders:
 - config:
     allow_extra: true
@@ -10,4 +10,4 @@ id: case-10
 inputs:
   prompt: Simplify this sentence for an internal email to the sales team. ‘Unlock
     the power of our quarterly report.’ Return one sentence.
-name: Case 10
+name: Edit prose outside a UI for an internal email

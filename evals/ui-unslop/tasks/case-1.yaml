@@ -10,12 +10,14 @@ graders:
   type: skill_invocation
 - config:
     regex_match:
-    - (?i)Sales
-    - (?i)report\.date
+    - (?i)<h1>\s*Sales\s*</h1>
+    - (?i)<time>\s*\{\s*report\.date\s*\}\s*</time>
+    regex_not_match:
+    - (?i)\b(live|pulse)\b
   name: evidence
   type: text
 id: case-1
 inputs:
-  prompt: Use ui-unslop. Give a minimal JSX patch for this static dashboard header.
+  prompt: Use ui-unslop. Return only the corrected JSX for this static dashboard header.
     The report has a date but no live feed. <header><span className='pulse'>Live</span><h1>Sales</h1><time>{report.date}</time></header>
-name: Case 1
+name: Check misleading status indicators in a static report

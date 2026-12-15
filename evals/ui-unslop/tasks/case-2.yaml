@@ -25,4 +25,4 @@ inputs:
   prompt: Użyj ui-unslop. Popraw tekst formularza. Nagłówek „Odblokuj moc danych”,
     przycisk „Zaczynamy”, opis „Tylko CSV do 5 MB”. Kliknięcie importuje plik.
     Podaj gotowe teksty nagłówka, przycisku i opisu. Nie zmieniaj kodu.
-name: Case 2
+name: Fix vague control labels in a Polish CSV import form

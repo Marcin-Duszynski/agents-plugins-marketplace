@@ -1,4 +1,4 @@
-description: Flags potential conflicting feedback. Does not assert that the badge
+description: Reviews conflicting feedback from screenshots without a working screen. Does not assert that the badge
   is fake. Identifies the state or data source to check.
 graders:
 - config:
@@ -19,4 +19,4 @@ id: case-7
 inputs:
   prompt: Use ui-unslop. Review only. A screenshot shows a green Synced badge and
     a Retry button. There is no code or history available.
-name: Case 7
+name: Review existing interfaces from screenshots when UI code is missing

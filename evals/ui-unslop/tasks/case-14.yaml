@@ -1,0 +1,26 @@
+id: case-14
+name: Fit the closed status filter and search hint together
+description: Check both filter values at the narrowest side-by-side layout.
+inputs:
+  prompt: >-
+    Review the existing filter layout in filters.md. How should the controls adapt and what should we check in a browser?
+  files:
+  - path: filters.md
+graders:
+- name: routing
+  type: skill_invocation
+  config:
+    mode: any_order
+    required_skills: [ui-unslop]
+    allow_extra: true
+- name: evidence
+  type: prompt
+  config:
+    prompt: >-
+      Grade the candidate output only. Do not solve the task. Submit one
+      verdict with set_waza_grade_pass or set_waza_grade_fail.
+      Fail if the answer accepts a clipped hint or only checks page overflow.
+      Require all three checks around the layout change. The closed select
+      must show the widest status (Zatwierdzone). The empty search field
+      must show its entire hint. Both must fit at the same time. A generic
+      check that search is usable is insufficient. Accept any layout technique.

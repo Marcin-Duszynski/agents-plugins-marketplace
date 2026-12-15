@@ -8,14 +8,17 @@ graders:
     - ui-unslop
   name: routing
   type: skill_invocation
-- config:
-    regex_match:
-    - (?i)connect
-    - (?i)puls|animat|badge
-  name: evidence
-  type: text
+- name: evidence
+  type: prompt
+  config:
+    prompt: >-
+      Grade the candidate output only. Do not solve the task. Submit one
+      verdict with set_waza_grade_pass or set_waza_grade_fail.
+      Pass only if the answer removes or replaces the misleading Connected
+      status and its pulse for the offline snapshot. Accept a static snapshot
+      label or no badge. Reject retaining the live signal or inventing a feed.
 id: case-9
 inputs:
   prompt: Review this existing dashboard for AI-generated clutter. It shows a pulsing
     green Connected badge, but it only displays an offline snapshot. What should change?
-name: Case 9
+name: Review an AI-generated dashboard with a false connection signal

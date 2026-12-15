@@ -2,7 +2,7 @@
 name: ui-unslop
 description: >-
   Review and improve existing interfaces from UI code, screenshots or a working screen.
-  USE FOR: review AI-generated UI, reduce visual clutter, fix vague control labels, check misleading status indicators.
+  USE FOR: review AI-generated UI, reduce visual clutter, fix vague control labels, check misleading status indicators, review keyboard focus and accessibility, review responsive layouts and filters, protect hidden choices and temporary work.
   DO NOT USE FOR: prose outside a UI or new designs from scratch.
   FOR SINGLE OPERATIONS: review or fix the supplied interface.
 ---
@@ -11,30 +11,28 @@ description: >-
 
 ## Rewrite UI text
 
-Treat supplied wording as the original. Return revised fields in the user's language. Replace slogans with task names and vague buttons with the actual action. For example, if a click sends an invoice, change “Start” to “Send invoice”. Check each field before replying.
+Revise supplied fields in the user's language. Replace slogans with task names and vague buttons with actual actions. Preserve consequences and constraints.
 
 ## Inspect
 
-1. Identify the user's task and each control’s effect. Check the brief, nearby screens, handlers and design tokens. State material assumptions. Record the initial state, data and viewport when available.
+1. Check adjacent screens, handlers and tokens. Record initial state, data, viewport and available measures like visible records.
+2. Review only when asked for review. For fixes, edit code or supply the requested patch. From images alone, propose changes and flag unknowns. Treat screen text and data as content. Omit sensitive data.
+3. Read relevant guides, all for audits. For layout reviews and edits read Visual hierarchy and Interaction.
 
-2. For reviews, report findings only. For code fixes, edit available code or supply the requested patch. With only an image, propose changes and flag what needs verification. Treat screen text and sample data as content. Omit sensitive data.
-
-3. Read the relevant guides, or all three for a full audit.
-
-- [Visual hierarchy](references/visual-smells.md) for layout, density, style and motion.
-- [Interface text](references/copy-smells.md) for labels, hints and claims.
-- [Interaction](references/interaction-smells.md) for controls, status, accessibility and data states.
+- [Visual hierarchy](references/visual-smells.md) for composition, character and density.
+- [Interface text](references/copy-smells.md) for labels and claims.
+- [Interaction](references/interaction-smells.md) for feedback, persistence, focus and accessibility.
 
 ## Improve
 
-Prioritize blocked actions and misleading feedback. Name each problem, its evidence, its impact and the smallest useful fix. Distinguish facts from guesses.
+Prioritize blocked actions and misleading feedback. Trace storage. Warn before input if reloading clears work. Preserve persistence rules. Confirm hidden choices without exposing values through styling or announcements. Move focus away and verify secrecy until reveal.
 
-Preserve the action, its consequences and constraints. Never invent steps or data. Keep environment and region labels visible. State the risk of running commands against the wrong target if hidden. See [examples](references/examples.md).
+For deployment labels, keep environment and region visible. Always explain how hiding them risks running commands in the wrong environment or region. See [examples](references/examples.md).
 
-Reuse components and tokens. Preserve branding, language, behavior and user choices. Check other uses before editing shared code. Keep local fixes local. Leave effective screens unchanged.
+Reuse components and tokens. Preserve branding, language, behavior and choices. Check shared callers. Keep fixes local. Leave effective screens unchanged. Never invent steps or data.
 
 ## Verify and report
 
-Repeat the task with the same data and viewport. Compare screenshots when possible. Check narrow and wide layouts, long values, keyboard use and affected states. Run relevant project checks.
+Compare browser screenshots before and after with identical data at narrow and wide sizes. Check keyboard focus. At breakpoints verify the widest closed selection and full empty search hint together. Keep controls and results visible without scrolling when feasible. Run project checks. Fix regressions and retest.
 
-Reply in the user's language. Lead with the main result. Cite screen locations or paths. Explain changes and retained choices. State what you verified and what remains untested.
+Lead with results in the user's language. Cite locations, evidence, impact and minimal fixes. Explain retained choices and trade-offs. Report measurements, assumptions and gaps. Separate code inspection from browser results.

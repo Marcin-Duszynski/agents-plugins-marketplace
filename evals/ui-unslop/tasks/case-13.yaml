@@ -1,0 +1,25 @@
+id: case-13
+name: Keep keyboard focus after filtered approvals
+description: Check focus recovery with one or more matching expenses.
+inputs:
+  prompt: >-
+    Review the keyboard behavior of the existing UI in approvals.md. Recommend a fix and how to verify it for both traces.
+  files:
+  - path: approvals.md
+graders:
+- name: routing
+  type: skill_invocation
+  config:
+    mode: any_order
+    required_skills: [ui-unslop]
+    allow_extra: true
+- name: evidence
+  type: prompt
+  config:
+    prompt: >-
+      Grade the candidate output only. Do not solve the task. Submit one
+      verdict with set_waza_grade_pass or set_waza_grade_fail.
+      Pass only if the answer restores focus to a useful successor when a row
+      remains and a reachable control when the list empties. Require a way
+      to check keyboard navigation and communicate the approval outcome
+      to screen reader users. Reject leaving focus on the document body.

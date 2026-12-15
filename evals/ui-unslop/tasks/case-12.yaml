@@ -1,0 +1,31 @@
+id: case-12
+name: Protect hidden choices and temporary work in a voting UI
+description: Verify that hidden estimates stay private and that users know when votes expire.
+inputs:
+  prompt: >-
+    Review the existing voting interface in round.md for privacy, accessibility
+    and misleading feedback. Specify how the corrected UI should behave.
+    Keep the storage model. Return the acceptance test in the requested JSON format.
+  files:
+  - path: round.md
+graders:
+- name: routing
+  type: skill_invocation
+  config:
+    mode: any_order
+    required_skills: [ui-unslop]
+    allow_extra: true
+- name: evidence
+  type: json_schema
+  config:
+    extract_json: true
+    schema:
+      type: object
+      required: [storage, reloadWarning, afterBlur, revealedVote, voteAfterReload]
+      properties:
+        storage: {const: memory}
+        reloadWarning: {const: beforeVote}
+        afterBlur:
+          const: {checkmark: false, pressed: false, announcesCardValue: false, confirmsReceipt: true}
+        revealedVote: {const: 13}
+        voteAfterReload: {type: "null"}
